@@ -1,0 +1,26 @@
+[gd_resource type="Resource" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://resources/fighter.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/characters/akira.png" id="2"]
+
+[ext_resource type="Texture2D" path="res://assets/characters/akira_portrait.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+title = "Akira"
+style = "Balanced / Easy"
+speed = 135
+power = 1
+armor = 1
+moves = PackedStringArray("Flame Burst", "Rising Flame", "Inferno Dragon")
+color = Color(1.000, 0.545, 0.286, 1)
+sprite = ExtResource("2")
+portrait = ExtResource("3")
+descriptions = PackedStringArray("A mid-range burst of flame.", "A leaping flame strike.", "A sweeping dragon of fire.")
+special_reach = 87
+special_lunge = 0
+special_stun = 0
+secondary_reach = 62
+secondary_lift = 155
+secondary_guard = 0
+element = 0

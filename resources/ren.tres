@@ -1,0 +1,26 @@
+[gd_resource type="Resource" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://resources/fighter.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/characters/ren.png" id="2"]
+
+[ext_resource type="Texture2D" path="res://assets/characters/ren_portrait.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+title = "Ren"
+style = "Rushdown / Medium"
+speed = 158
+power = 0.89
+armor = 1.08
+moves = PackedStringArray("Thunder Dash", "Lightning Wave", "Storm Breaker")
+color = Color(0.400, 0.925, 1.000, 1)
+sprite = ExtResource("2")
+portrait = ExtResource("3")
+descriptions = PackedStringArray("Dash forward behind a spark.", "A long-range electric wave.", "A wide thunder strike.")
+special_reach = 58
+special_lunge = 235
+special_stun = 0
+secondary_reach = 96
+secondary_lift = 0
+secondary_guard = 0
+element = 1
