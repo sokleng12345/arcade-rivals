@@ -14,6 +14,7 @@ RUN curl --fail --silent --show-error --location --retry 3 \
 FROM debian:bookworm-slim
 COPY --from=engine /usr/local/bin/godot /usr/local/bin/godot
 COPY --from=proxy /usr/bin/caddy /usr/bin/caddy
+RUN install -m 755 /usr/bin/caddy /usr/bin/caddy.clean && mv -f /usr/bin/caddy.clean /usr/bin/caddy
 WORKDIR /game
 ENV HOME=/game \
     XDG_DATA_HOME=/game/.local/share \
