@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: arcade-rivals-match
+    runtime: docker
+    plan: free
+    healthCheckPath: /health

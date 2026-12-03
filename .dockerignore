@@ -1,0 +1,14 @@
+**
+!Dockerfile
+!deployment/
+!deployment/Caddyfile
+!deployment/start-websocket.sh
+!project.godot
+!assets/
+!assets/**
+!resources/
+!resources/**
+!scenes/
+!scenes/**
+!scripts/
+!scripts/**
